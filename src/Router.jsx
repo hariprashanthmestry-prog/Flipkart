@@ -6,10 +6,7 @@ const router = createBrowserRouter([
     path: "/",
     element: <Home />,
   },
-  {
-    path: "/about",
-    element: <p>about</p>,
-  },
+ 
 ]);
 
 export default router;

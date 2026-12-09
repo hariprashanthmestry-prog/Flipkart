@@ -1,0 +1,274 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+footer {
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    background-color: Black;
+    color: white;
+    padding: 20px 50px;
+}
+
+.one,
+.two,
+.three,
+.four,
+.five {
+    width: 20%;
+    height: 100%;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.one-p,
+.two-p,
+.three-p,
+.four-p,
+.five-p {
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 17px;
+}
+
+.one ul,
+.two ul,
+.three ul,
+.four ul {
+    list-style: none;
+}
+
+.one ul li,
+.two ul li,
+.three ul li,
+.four ul li {
+    padding: 10px 0;
+    font-size: 14px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.one ul li a,
+.two ul li a,
+.three ul li a,
+.four ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.one ul li:hover,
+.two ul li:hover,
+.three ul li:hover,
+.four ul li:hover {
+    text-decoration: underline;
+}
+
+.hr {
+    width: 1px;
+    height: 90%;
+    background-color: rgb(110, 109, 109);
+    margin: 20px 0;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: space-between;
+    width: 100px;
+    margin-top: 20px;
+
+}
+
+.social-icons ul {
+    display: flex;
+    justify-content: space-between;
+    width: 100px;
+    gap: 15px;
+
+}
+
+.social-icons ul li {
+    font-size: 20px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.social-icons ul li a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.bi-facebook:hover {
+    color: #6186d6;
+}
+
+.bi-instagram:hover {
+    color: #e1306c;
+}
+
+.bi-youtube:hover {
+    color: #f21d1d;
+}
+
+.lower-footer {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(30, 30, 30);
+    color: white;
+    gap: 50px;
+}
+
+.lower-footer p {
+    font-size: 14px;
+}
+
+@media (max-width:800px) {
+    footer {
+        width: 100%;
+        height: 100%;
+    }
+
+    .one,
+    .two,
+    .three,
+    .four,
+    .five {
+        width: 20%;
+        height: 100%;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .one-p,
+    .two-p,
+    .three-p,
+    .four-p,
+    .five-p {
+        font-size: 10px;
+        font-weight: bold;
+        padding-bottom: 17px;
+    }
+
+    .one ul,
+    .two ul,
+    .three ul,
+    .four ul {
+        list-style: none;
+    }
+
+    .one ul li,
+    .two ul li,
+    .three ul li,
+    .four ul li {
+        padding: 10px 0;
+        font-size: 8px;
+        cursor: pointer;
+        list-style: none;
+    }
+
+    .one ul li a,
+    .two ul li a,
+    .three ul li a,
+    .four ul li a {
+        text-decoration: none;
+        color: white;
+    }
+
+    .one ul li:hover,
+    .two ul li:hover,
+    .three ul li:hover,
+    .four ul li:hover {
+        text-decoration: underline;
+    }
+
+    .hr {
+        width: 1px;
+        height: 90%;
+        background-color: rgb(110, 109, 109);
+        margin: 20px 0;
+    }
+
+    .footer-text {
+        font-size: 8px;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: space-between;
+        width: 100px;
+        margin-top: 20px;
+
+    }
+
+    .social-icons ul {
+        display: flex;
+        justify-content: space-between;
+        width: 100px;
+        gap: 15px;
+
+    }
+
+    .social-icons ul li {
+        font-size: 13px;
+        cursor: pointer;
+        list-style: none;
+    }
+
+    .social-icons ul li a {
+        text-decoration: none;
+        color: white;
+
+    }
+
+    .lower-footer {
+        width: 100%;
+        height: 50px;
+
+        background-color: rgb(30, 30, 30);
+        color: white;
+        gap: 50px;
+    }
+
+    .lower-footer-five {
+        width: 100%;
+        font-size: 8px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .lower-footer-one,
+    .lower-footer-two,
+    .lower-footer-three,
+    .lower-footer-four {
+        display: none;
+    }
+
+    .lower-footer img {
+        display: none;
+    }
+}
+
+@media (max-width:1000px) {
+    .lower-footer {
+        width: 100%;
+        height: 50px;
+        background-color: rgb(30, 30, 30);
+        color: white;
+        gap: 50px;
+    }
+
+    .lower-footer p {
+        width: auto;
+    }
+
+    .lower-footer img {
+        display: none;
+    }
+}
