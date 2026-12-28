@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import payment from "../assets/footer/payment-method-69e7ec.svg";
 import "./footer.css";

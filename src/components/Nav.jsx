@@ -7,7 +7,7 @@ import carousel3 from "../assets/Carousel 3.webp";
 import carousel4 from "../assets/Carousel 4.webp";
 import carousel5 from "../assets/Carousel 5.webp";
 import "./nav.css";
-const Nav = () => {
+const Nav = ({ showCarousel = true }) => {
   const [isLoginDropdownOpen, setIsLoginDropdownOpen] = useState(false);
   const carouselTrackRef = useRef(null);
 
@@ -134,80 +134,80 @@ const Nav = () => {
       <hr />
       <div className="lower-nav">
         <ul className="lo-nav">
-          <Link>
+          <Link to="/">
             <li>
               <i className="bi bi-bag"></i>
               <p>For You</p>
             </li>
           </Link>
 
-          <Link>
+          <Link to="/fashion">
             <li>
               <i class="bi bi-anthropic"></i>
               <p>Fashion</p>
             </li>
           </Link>
-          <Link>
+          <Link to="/">
             <li>
               <i class="bi bi-phone"></i>
               <p>Mobiles</p>
             </li>
           </Link>
-          <Link>
+          <Link to="/">
             <li>
               <i class="bi bi-laptop"></i>
               <p>Laptops</p>
             </li>
           </Link>
-          <Link>
+          <Link to="/">
             <li>
               💄
               <p>Beauty</p>
             </li>
           </Link>
-          <Link>
+          <Link to="/">
             <li>
               <i class="bi bi-lamp"></i>
               <p>Home</p>
             </li>
           </Link>
-          <Link>
+          <Link to="/">
             <li>
               <i class="bi bi-tv"></i>
               <p>Appliances</p>
             </li>
           </Link>
-          <Link>
+          <Link to="/">
             <li>
               🧸
               <p>Toys</p>
             </li>
           </Link>
-          <Link>
+          <Link to="/">
             <li>
               <i class="bi bi-fork-knife"></i>
               <p>Food and Others</p>
             </li>
           </Link>
-          <Link>
+          <Link to="/">
             <li>
               🪖
               <p>Auto and Acc</p>
             </li>
           </Link>
-          <Link>
+          <Link to="/">
             <li>
               🏏
               <p>Sports</p>
             </li>
           </Link>
-          <Link>
+          <Link to="/">
             <li>
               🪑
               <p>Furniture</p>
             </li>
           </Link>
-          <Link>
+          <Link to="/">
             <li>
               📕
               <p>Books</p>
@@ -216,33 +216,35 @@ const Nav = () => {
         </ul>
       </div>
 
-      <div className="carousel">
-        <div className="inner-carousel">
-          <div className="carousel-track" ref={carouselTrackRef}>
-            {imgUrls.map((imgUrl, index) => (
-              <div className="carousel-item" key={imgUrl}>
-                <img src={imgUrl} alt={`Carousel ${index + 1}`} />
-              </div>
-            ))}
+      {showCarousel && (
+        <div className="carousel">
+          <div className="inner-carousel">
+            <div className="carousel-track" ref={carouselTrackRef}>
+              {imgUrls.map((imgUrl, index) => (
+                <div className="carousel-item" key={imgUrl}>
+                  <img src={imgUrl} alt={`Carousel ${index + 1}`} />
+                </div>
+              ))}
+            </div>
           </div>
+          <button
+            type="button"
+            className="prev"
+            onClick={() => scrollCarousel("previous")}
+            aria-label="Previous slide"
+          >
+            <i className="bi bi-chevron-left" aria-hidden="true"></i>
+          </button>
+          <button
+            type="button"
+            className="next"
+            onClick={() => scrollCarousel("next")}
+            aria-label="Next slide"
+          >
+            <i className="bi bi-chevron-right" aria-hidden="true"></i>
+          </button>
         </div>
-        <button
-          type="button"
-          className="prev"
-          onClick={() => scrollCarousel("previous")}
-          aria-label="Previous slide"
-        >
-          <i className="bi bi-chevron-left" aria-hidden="true"></i>
-        </button>
-        <button
-          type="button"
-          className="next"
-          onClick={() => scrollCarousel("next")}
-          aria-label="Next slide"
-        >
-          <i className="bi bi-chevron-right" aria-hidden="true"></i>
-        </button>
-      </div>
+      )}
     </>
   );
 };

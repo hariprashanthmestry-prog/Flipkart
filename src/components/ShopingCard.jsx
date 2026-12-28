@@ -1,15 +1,24 @@
-import React from 'react'
+import BuyNowButton from "./BuyNowButton";
+import "./ShopingCard.css";
 
-const ShopingCard = () => {
+const ShopingCard = ({ images, deleteNum, currentPrice, discount, name }) => {
   return (
     <>
-    <div className="shopingCard">
-        {/* <img src={} alt="" /> */}
-        <p><del>{}</del></p>
-        <span></span>
-    </div>
+      <div className="outer-card">
+        <div className="shopingCard">
+          <img src={images} alt="" />
+          <p className="delete-num">
+            <del>{deleteNum}</del>
+          </p>
+          <span className="current-price">{currentPrice}</span>
+          <span className="discount">{discount}</span>
+          <span className="name">{name}</span>
+          <div className="btn"></div>
+          <BuyNowButton />
+        </div>
+      </div>
     </>
-  )
-}
+  );
+};
 
-export default ShopingCard
+export default ShopingCard;
